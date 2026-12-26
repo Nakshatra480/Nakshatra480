@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=E0A526&center=true&vCenter=true&width=600&height=44&lines=Python+and+Go%2C+daily+drivers;backends+that+stay+up;merged+upstream+in+CNCF+projects" alt="Typing SVG" />
 
-<a href="https://my-portfolio-sage-six-35.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=vercel&logoColor=E0A526"/></a>
+<a href="https://nakshatra-sharma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1a1a1a?style=for-the-badge&logo=vercel&logoColor=E0A526"/></a>
 <a href="https://www.linkedin.com/in/nakshatra-sharma-022281367"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:nakshatra.sharma3012@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
